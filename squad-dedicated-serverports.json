@@ -14,17 +14,17 @@
         "Description": "Port for Steam query traffic"
     },
     {
-        "Protocol": "Both",
+        "Protocol": "UDP",
         "Port": 15000,
         "Ref": "BeaconPort",
         "Name": "Beacon Port",
-        "Description": "Port for the server browser and EOS (UDP and TCP)"
+        "Description": "Port for the server browser and EOS"
     },
     {
-        "Protocol": "Both",
+        "Protocol": "TCP",
         "Port": 21114,
         "Ref": "RemoteAdminPort",
         "Name": "RCON Port",
-        "Description": "Port for RCON traffic (UDP and TCP)"
+        "Description": "Port for RCON traffic"
     }
 ]
